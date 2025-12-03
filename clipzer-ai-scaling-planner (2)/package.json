@@ -1,0 +1,24 @@
+{
+  "name": "clipzer-ai-scaling-planner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc && cp index.html metadata.json public/"
+  },
+  "dependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/compiler": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@angular/forms": "^21.0.2",
+    "@angular/platform-browser": "^21.0.0",
+    "@google/genai": "^1.30.0",
+    "rxjs": "^7.8.2",
+    "@angular/build": "^21.0.0",
+    "@angular/cli": "^21.0.0",
+    "@angular/compiler-cli": "^21.0.0",
+    "tailwindcss": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
